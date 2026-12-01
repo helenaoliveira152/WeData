@@ -1,10 +1,20 @@
-import ProfilCard from "../components/ProfilCard";
+import ProfileCard from "../components/ProfileCard";
 
-const eu = { id: 0 , numero: 0, nome: "Nome", foto: ""}
-export default function MeuPerfil(){
-    return(
-        <section className="painel painel-centro">
-            <ProfilCard aluno={eu}/>
-        </section>
-    )
+const eu = {
+  id: 0,
+  numero: 0,
+  legenda: "Foto do aluno",
+  nome: "Nome",
+  profissao: "Profissão",
+  idade: "Idade",
+  descricao: "Descrição",
+  foto: "", // ex: "/fotos/eu.png"
+};
+
+export default function MeuPerfil() {
+  return (
+    <section className="painel painel-centro">
+      <ProfileCard aluno={eu} grande />
+    </section>
+  );
 }

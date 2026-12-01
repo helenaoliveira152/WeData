@@ -16,9 +16,9 @@ export default function OutrosPerfis() {
   );
 
   return (
-    <section className="painel">
+    <section className="painel painel-outros">
       <div className="painel-topo">
-        <Link to="/" className="voltar">←</Link>
+        <Link to="/" className="voltar" aria-label="Voltar">←</Link>
         <h2>Outros perfis</h2>
         <SearchBar valor={busca} aoMudar={setBusca} />
       </div>

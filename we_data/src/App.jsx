@@ -5,12 +5,12 @@ import OutrosPerfis from "./pages/OutrosPerfis";
 
 export default function App() {
   return (
-    <>
+    <div className="app">
       <Navbar />
       <Routes>
         <Route path="/" element={<MeuPerfil />} />
         <Route path="/outros" element={<OutrosPerfis />} />
       </Routes>
-    </>
+    </div>
   );
 }
